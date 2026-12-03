@@ -1,0 +1,9 @@
+name: okxl-ru-native
+version: 0.3.1
+description: Russian additions for the built-in Hermes Desktop interface
+author: AI-Office OKXL
+license: MIT
+requires_hermes: ">=0.23.6,<0.24.0"
+provides_locales:
+  - id: ru
+    endonym: Русский
